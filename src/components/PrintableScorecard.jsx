@@ -15,7 +15,7 @@ export function PrintableScorecard({
     .join('');
 
   return (
-    <div className={isPreviewMode ? 'band-tinted' : ''}>
+    <div className={isPreviewMode ? 'band-tinted report-preview-page' : ''}>
       <div className={isPreviewMode ? 'container' : ''}>
         <div className="print-sheet-wrapper">
           {isPreviewMode && (

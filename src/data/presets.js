@@ -22,7 +22,7 @@ export const DEFAULT_AGENCY_CONFIG = {
   agencyName: 'Northbridge Search',
   preparedBy: 'Maya Lin, Principal Strategist',
   clientName: '',
-  accentColor: '#C64520',
+  accentColor: '#0877B9',
   logoUrl: '',
   contactEmail: 'maya@northbridgesearch.co',
 };

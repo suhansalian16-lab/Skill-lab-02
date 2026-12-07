@@ -15,7 +15,7 @@ function getInitialTheme() {
   } catch {
     // Ignore storage access errors
   }
-  return 'dark';
+  return 'light';
 }
 
 export default function App() {

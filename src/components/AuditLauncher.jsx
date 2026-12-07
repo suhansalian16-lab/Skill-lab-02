@@ -107,22 +107,25 @@ export function AuditLauncher({ agency, onUpdateAgency, onStartAudit }) {
 
   return (
     <>
-      <section className="band-hero" aria-labelledby="hero-heading">
+      <section className="band-hero launcher-hero" aria-labelledby="hero-heading">
         <div className="container hero-split">
-          <div>
+          <div className="hero-copy">
             <div className="eyebrow">
               <span className="live-dot" aria-hidden="true" />
               Live AI Search Diagnostics
             </div>
             <h1 id="hero-heading" className="hero-title">
-              Show clients why ChatGPT &amp; Perplexity cite their competitors instead.
+              Build client visibility in the new era of AI search.
             </h1>
             <p className="hero-subtitle prose">
-              Drop in a prospect&apos;s domain and industry below. GeoPulse checks{' '}
+              See why answer engines cite your clients—or their competitors. GeoPulse checks{' '}
               <code className="mono-inline">llms.txt</code>, homepage JSON-LD schema, FAQ clarity,
-              and named entity coverage—then packages the findings into a PDF scorecard under your
-              own agency branding.
+              and named entity coverage, then creates a client-ready scorecard in your agency brand.
             </p>
+            <a className="btn btn-hero" href="#audit-form-heading">
+              Start a client audit
+              <ArrowRight size={18} aria-hidden="true" />
+            </a>
           </div>
 
           <aside className="hero-preview-card" aria-label="Interactive GEO score before and after preview">
@@ -184,7 +187,18 @@ export function AuditLauncher({ agency, onUpdateAgency, onStartAudit }) {
         </div>
       </section>
 
-      <section className="band-tinted" aria-labelledby="audit-form-heading">
+      <section className="platform-strip" aria-label="Supported AI search platforms">
+        <div className="container platform-strip-inner">
+          <span className="platform-strip-label">Visibility checks for</span>
+          <div className="platform-list">
+            <span className="platform-name">ChatGPT Search</span>
+            <span className="platform-name">Perplexity</span>
+            <span className="platform-name">Gemini AI</span>
+          </div>
+        </div>
+      </section>
+
+      <section className="band-tinted launcher-form-section" aria-labelledby="audit-form-heading">
         <div className="container launcher-grid">
           <div className="card card-pad">
             <div className="card-header">
@@ -495,7 +509,7 @@ export function AuditLauncher({ agency, onUpdateAgency, onStartAudit }) {
         </div>
       </section>
 
-      <section className="band-deep" aria-labelledby="methodology-heading">
+      <section className="band-paper launcher-methodology" aria-labelledby="methodology-heading">
         <div className="container">
           <div className="dark-index-head">
             <h2 id="methodology-heading" className="dark-index-title">

@@ -39,7 +39,18 @@ export function Header({
           </span>
         </button>
 
-        <nav className="topbar-actions" aria-label="Workspace controls">
+        <nav className="topbar-actions" aria-label="Site navigation and workspace controls">
+          {!hasReport && (
+            <div className="topbar-links">
+              <a className="topbar-link" href="#audit-form-heading">
+                Run an audit
+              </a>
+              <a className="topbar-link" href="#methodology-heading">
+                Methodology
+              </a>
+            </div>
+          )}
+
           <button
             type="button"
             className="theme-toggle-btn"

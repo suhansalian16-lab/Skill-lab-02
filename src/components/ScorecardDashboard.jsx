@@ -83,7 +83,7 @@ export function ScorecardDashboard({
 
   return (
     <>
-      <section className="band-hero" aria-labelledby="exec-report-heading">
+      <section className="band-hero results-hero" aria-labelledby="exec-report-heading">
         <div className="container">
           <div className="card exec-banner">
             <div
@@ -159,7 +159,7 @@ export function ScorecardDashboard({
         </div>
       </section>
 
-      <section className="band-tinted" aria-labelledby="pillars-heading">
+      <section className="band-tinted results-section" aria-labelledby="pillars-heading">
         <div className="container">
           <div className="section-head">
             <div>
@@ -240,7 +240,7 @@ export function ScorecardDashboard({
         </div>
       </section>
 
-      <section className="band-paper" aria-labelledby="matrix-heading">
+      <section className="band-paper results-matrix" aria-labelledby="matrix-heading">
         <div className="container">
           <div className="card">
             <div className="table-card-header">
@@ -314,7 +314,7 @@ export function ScorecardDashboard({
         </div>
       </section>
 
-      <section className="band-deep" aria-labelledby="roadmap-section-heading">
+      <section className="band-deep results-action" aria-labelledby="roadmap-section-heading">
         <div className="container">
           <div className="dark-section-heading">
             <h2 id="roadmap-section-heading" className="section-title">

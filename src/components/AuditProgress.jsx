@@ -8,7 +8,7 @@ export function AuditProgress({ request, activeStepIndex, onSkip }) {
   );
 
   return (
-    <section className="band-paper" aria-labelledby="progress-heading">
+    <section className="band-paper progress-page" aria-labelledby="progress-heading">
       <div className="container">
         <div className="card card-pad progress-shell">
           <div className="card-header">
